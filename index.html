@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot Pastelería Gourmet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>🍰 Asistente de Compra Gourmet</h1>
+      <p>Te ayudo a elegir, comprar rápido y resolver dudas al instante.</p>
+    </header>
+
+    <section class="quick-actions" aria-label="Acciones rápidas">
+      <button class="quick-btn" data-msg="Quiero comprar una torta para hoy">Comprar ahora</button>
+      <button class="quick-btn" data-msg="¿Qué opciones sin azúcar tienen?">Opciones sin azúcar</button>
+      <button class="quick-btn" data-msg="Me parece caro">Objeción: precio</button>
+      <button class="quick-btn" data-msg="No sé cuál elegir">Ayúdame a elegir</button>
+    </section>
+
+    <section id="chat" class="chat" aria-live="polite"></section>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        id="user-input"
+        type="text"
+        placeholder="Escribe tu mensaje..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
